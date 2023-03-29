@@ -11,3 +11,4 @@ Parsing shp, dbf, shx etc later (or converting to JSON for API calls): https://g
 
 ## Currently Using
 - A Cloudflare worker running: https://github.com/jasoryeh/tfrs
+- OpenStreetMap maps while developing
